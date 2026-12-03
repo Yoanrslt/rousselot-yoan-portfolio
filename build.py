@@ -12,7 +12,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from content import (BEYOND, EXTRA_TIMELINE, LETTERS, PAGES, PERSON, PROJECTS,  # noqa: E402
+from content import (BEYOND, DETAIL_ORDER, EXTRA_TIMELINE, LETTERS, PAGES, PERSON, PROJECTS,  # noqa: E402
                      SKILLS, TIMELINE_ORDER, UI)
 
 L = "fr"
@@ -394,11 +394,11 @@ def expand(body, root):
     return body
 
 
-ordered = [PAGE[s] for s in TIMELINE_ORDER if isinstance(s, str)]
+ordered = [PAGE[s] for s in DETAIL_ORDER]
 for i, p in enumerate(ordered):
     d = p[L]
     root, home = "../", "../index.html"
-    tag = u["type_labels"][p["kind"]]
+    tag = d.get("tag") or u["type_labels"][p["kind"]]
     back_anchor = "projets" if p["kind"] == "project" else "parcours"
     back_label = u["back_projects"] if p["kind"] == "project" else u["back_path"]
 
