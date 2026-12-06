@@ -1,11 +1,14 @@
 # Portfolio · Yoan Rousselot
 
-Portfolio (français) : accueil et pages détaillées.
+Portfolio bilingue (français / anglais) : accueil et pages détaillées.
 
-- `index.html` : page d'accueil
-- `experiences/`, `projects/`, `education/` : pages détaillées
-- `content.py` : tous les textes
-- `build.py` : génère les pages (`python build.py`)
+- `index.html` : page d'accueil (français)
+- `experiences/`, `projects/`, `education/` : pages détaillées (français)
+- `en/` : version anglaise, même arborescence
+- `content.py` : tous les textes, en français et en anglais
+- `build.py` : génère les pages des deux langues (`python build.py`)
 - `assets/style.css`, `assets/main.js` : style et animations
+
+Un bouton FR / EN dans l'en-tête ouvre la même page dans l'autre langue.
 
 Site statique : aucun build nécessaire pour l'hébergement, le dossier racine est publié tel quel.

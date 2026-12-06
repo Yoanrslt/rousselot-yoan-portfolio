@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yoan Rousselot · Portfolio</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="alternate" hreflang="fr" href="../index.html">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+/* Mesure d'audience sans cookie (GoatCounter) : pages vues et clics sur les contacts / lettres. */
+(function () {
+  var sites = {"yoan-rousselot-portfolio": "principal", "rousselot-yoan-portfolio": "rousselot-yoan", "yoan-rousselot-portfolio-v1": "v1"};
+  var site = sites[location.hostname.split(".")[0]] || location.hostname;
+  window.goatcounter = {path: function (p) { return "/" + site + p; }};
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest ? ev.target.closest("a[href]") : null;
+    if (!a || !window.goatcounter.count) return;
+    var h = a.getAttribute("href"), n = "";
+    if (/^mailto:/.test(h)) n = "clic-email";
+    else if (/^tel:/.test(h)) n = "clic-appel";
+    else if (/^sms:/.test(h)) n = "clic-sms";
+    else if (/linkedin\.com/.test(h)) n = "clic-linkedin";
+    else if (/\.pdf(\?|$)/.test(h)) n = "lettre-" + h.split("?")[0].split("/").pop().split(".pdf")[0].replace("lettre-", "").replace("recommandation-", "");
+    else if (a.hasAttribute("hreflang")) n = "langue-" + a.getAttribute("hreflang");
+    if (n) window.goatcounter.count({path: "/" + site + "/" + n, title: n, event: true});
+  });
+})();
+</script>
+<script data-goatcounter="https://rousselot-yoan.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span></span></div>
+<header class="top">
+  <a class="mark" href="#top" aria-label="Home"><b>YR</b><span>Yoan Rousselot</span></a>
+  <nav class="top-nav" aria-label="Navigation"><a href="#profil"><i class="mono">01</i>Profile</a><a href="#competences"><i class="mono">02</i>Skills</a><a href="#parcours"><i class="mono">03</i>Journey</a><a href="#projets"><i class="mono">04</i>Projects</a><a href="#recommandations"><i class="mono">05</i>References</a><a href="#contact"><i class="mono">06</i>Contact</a></nav>
+  <div class="lang-sw mono" role="group" aria-label="Language">
+    <span class="current" aria-current="true">EN</span><a href="../index.html" hreflang="fr" lang="fr" title="Lire en français">FR</a>
+  </div>
+  <button class="burger" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
+</header>
+<main>
+
+<section class="hero" id="top" data-bg="#0b0b0c">
+  <div class="wrap hero-grid">
+    <p class="hero-meta mono rv"><span>Portfolio</span><span>Marseille, France</span><span>MSc Bioengineering (2nd year) · Aix-Marseille University</span></p>
+    <h1 class="name" aria-label="Yoan Rousselot">
+      <span class="line n1"><span>Yoan</span></span>
+      <span class="line n2"><span>Rousselot</span></span>
+    </h1>
+    <figure class="hero-portrait" aria-hidden="true">
+      <img src="../assets/img/portrait.webp?v=58edf367" alt="" width="1100" height="1467">
+    </figure>
+    <p class="tagline rv">From Gendarmerie officer <em>to biomedical engineering.</em></p>
+    <div class="hero-foot">
+      <p class="lead rv">An unconventional path driven by one goal: putting my technical and human skills to work for the medical world.</p>
+      <div class="hero-side rv">
+        <p class="avail"><i aria-hidden="true"></i>Looking for a 6-month end-of-studies internship from mid-February 2027 · Open to relocation in France and abroad</p>
+        <p class="hero-actions"><a class="btn" href="#parcours">See my journey<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a><a class="tlink" href="#contact">Get in touch</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="wrap"><div class="stats"><div class="stat rv"><span class="stat-v" data-count>4 yrs</span><span class="stat-l">as a Gendarmerie NCO</span></div><div class="stat rv"><span class="stat-v" data-count>Up to 30</span><span class="stat-l">team members led</span></div><div class="stat rv"><span class="stat-v" data-count>4</span><span class="stat-l">experiences in biomedical engineering and human physiology</span></div><div class="stat rv"><span class="stat-v" data-count>3</span><span class="stat-l">languages: French (native), English C1, Japanese A2</span></div></div></div>
+</section>
+<section class="sec" id="profil" data-bg="#100f0d">
+  <div class="col">
+    <header class="sec-head"><span class="sec-num mono">01</span><h2 class="sec-title"><span class="line"><span>Profile</span></span></h2></header>
+    <div class="profil-grid">
+      <h3 class="statement"><span class="line"><span>Solving real problems,</span></span><span class="line"><span>sharing knowledge and working as a team.</span></span></h3>
+      <div class="prose">
+        <p class="rv">Going back to university gave me the technical foundation I was missing. Alongside my studies, my laboratory and industry internships, as well as my rehabilitation medical device project, gave me scientific rigour, analytical thinking and a hands-on understanding of the sector's requirements.</p><p class="rv">In the Gendarmerie, I learned to handle pressure, to act methodically and rigorously in urgent situations and to adapt to every audience. It gave me a taste for challenges, teaching and conflict management.</p><p class="rv">Now in the second year of an MSc in Tissue and Implant Bioengineering, I want to bring this <strong>combined scientific and human skill set</strong> to engineering projects in the medical field.</p>
+      </div>
+    </div>
+    <div class="pillars"><div class="pillar rv"><span class="mono idx">A</span><h3>Field experience &amp; leadership</h3><p>Decisions under pressure, leading teams of up to 30 people, strict adherence to procedures.</p></div><div class="pillar rv"><span class="mono idx">B</span><h3>Scientific rigour</h3><p>Experimental protocols, EMG and motion capture, signal processing, statistics.</p></div><div class="pillar rv"><span class="mono idx">C</span><h3>Quality &amp; regulatory mindset</h3><p>ISO 13485, ISO/IEC 17025, MDR 2017/745: audits, CAPA, document control, traceability.</p></div></div>
+  </div>
+</section>
+<section class="sec" id="competences" data-bg="#0b1214">
+  <div class="col">
+    <header class="sec-head"><span class="sec-num mono">02</span><h2 class="sec-title"><span class="line"><span>Skills</span></span></h2><span class="sec-note mono">A combined technical and human skill set</span></header>
+    <div class="skill-table"><div class="skill-row rv"><h3>Quality &amp; regulatory</h3><div class="skill-body"><p class="skill-sub">ISO 13485, ISO/IEC 17025, ISO 14971, ISO 10993, MDR 2017/745, 21 CFR Part 820</p><ul class="dots"><li>Internal audits</li><li>CAPA</li><li>Non-conformities</li><li>Document control</li><li>Traceability</li><li>COFRAC accreditation</li><li class="wide">Technical documentation in a regulated environment</li></ul></div></div><div class="skill-row rv"><h3>Biomechanics &amp; experimentation</h3><div class="skill-body"><p class="skill-sub">From literature review to statistical analysis</p><ul class="dots"><li>Experimental protocols</li><li>Validity &amp; reliability</li><li>Multichannel EMG</li><li>Inertial sensors (IMU)</li><li>Motion capture</li><li>Signal processing</li><li>Statistical analysis</li><li>Usability (SUS)</li><li>Mechanical testing</li><li>Strain gauges</li></ul></div></div><div class="skill-row rv"><h3>Design &amp; tools</h3><div class="skill-body"><p class="skill-sub">From medical image to prototype</p><ul class="dots"><li>SolidWorks</li><li>Abaqus (static, Explicit)</li><li>Mimics</li><li>3-matic</li><li>CT image segmentation</li><li>MATLAB</li><li>Python</li><li>Excel · Office</li><li>Material selection</li><li>3D printing (FDM, resin)</li><li>Fablab prototyping</li></ul></div></div><div class="skill-row rv"><h3>Digitalisation</h3><div class="skill-body"><p class="skill-sub">Simpler, better-traced quality processes</p><ul class="dots"><li>Qualnet workflows</li><li>User portal</li><li>Folder structure &amp; access rights</li><li>Document coding</li><li>Quality KPIs (TCD, TRA, CAPA)</li></ul></div></div></div>
+    <div class="tri">
+      <div class="tri-col rv"><h4 class="mono cap">Transferable skills</h4><ol class="num-list"><li>Leading, training and coaching groups: up to 30 team members, 15 athletes per session, reservists, Gendarmerie cadets.</li><li>Problem analysis and solving, decision-making in critical situations.</li><li>Clear written and spoken communication with varied audiences.</li><li>Operational leadership, conflict management, project and team management.</li></ol></div>
+      <div class="tri-col rv"><h4 class="mono cap">Languages</h4><div class="lang"><div class="lang-top"><strong>French</strong><span class="mono">Native</span></div><div class="gauge"><span style="--w:100%"></span></div></div><div class="lang"><div class="lang-top"><strong>English</strong><span class="mono">C1 · professional</span></div><div class="gauge"><span style="--w:85%"></span></div></div><div class="lang"><div class="lang-top"><strong>Japanese</strong><span class="mono">A2 · self-taught for 3 years</span></div><div class="gauge"><span style="--w:35%"></span></div></div></div>
+      <div class="tri-col rv"><h4 class="mono cap">Licences, certificates and first aid</h4><ul class="plain"><li>Driving licences B and A</li><li>Skydiving licence B</li><li>Scuba diving level 1</li><li>First aid (PSC1 / SC1)</li></ul></div>
+    </div>
+    <h3 class="sub-display rv">Personal qualities</h3>
+    <div class="quals"><div class="qual rv"><h4>Rigour</h4><p>Strict procedures in the Gendarmerie, then audits and traceability at HTI.</p></div><div class="qual rv"><h4>Autonomy</h4><p>Designed a protocol and measurement setup on my own at LIBM and recruited 25+ participants; ran several projects in parallel at HTI.</p></div><div class="qual rv"><h4>Leadership</h4><p>Teams of up to 30 people, training of reservists.</p></div><div class="qual rv"><h4>Composure</h4><p>Autonomous decisions in critical situations, Operation Sentinelle.</p></div><div class="qual rv"><h4>Adaptability</h4><p>From the Gendarmerie to research, then quality; an exchange year in Quebec.</p></div><div class="qual rv"><h4>Teaching</h4><p>Coaching athletes, supervising cadets, presenting in cross-department meetings.</p></div><div class="qual rv"><h4>Perseverance</h4><p>Two years of intensive training for the GIGN selection tests, self-taught Japanese.</p></div><div class="qual rv"><h4>Synthesis</h4><p>Scientific rigour and emotional intelligence in support of decisions.</p></div></div>
+  </div>
+</section>
+<section class="hscroll" id="parcours" data-bg="#15110b">
+  <div class="hscroll-sticky">
+    <div class="col hscroll-head">
+      <header class="sec-head"><span class="sec-num mono">03</span><h2 class="sec-title"><span class="line"><span>Journey</span></span></h2><span class="sec-note mono">Most recent first</span></header>
+    </div>
+    <div class="track">
+      <div class="stop-intro">
+        <p class="mono">Keep scrolling</p>
+        <p class="intro-big">10 steps,<br>from 2026 back to 2017.</p>
+        <span class="intro-arrow" aria-hidden="true">→</span>
+      </div>
+      <article class="stop up" data-kind="exp">
+  <div class="stop-text">
+    <p class="mono stop-meta"><span>01 / 10</span><span class="k-exp">Experience</span><span>Apr. – Aug. 2026</span></p>
+    <h3>Quality Engineering Intern</h3>
+    <p class="stop-org">HTI Technologies · HTI Group</p>
+    <p class="stop-desc">ISO/IEC 17025 QMS for AURA Lab&#x27;s COFRAC accreditation, digital quality workflows, workstation audits and CAPA.</p>
+    <a class="tlink" href="experiences/hti-technologies.html">See details<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+  </div>
+  <div class="stop-node" aria-hidden="true"><i></i></div>
+  <div class="stop-alt">
+    <span class="stop-year" aria-hidden="true">2026</span>
+  </div>
+</article><article class="stop down" data-kind="project">
+  <div class="stop-text">
+    <p class="mono stop-meta"><span>02 / 10</span><span class="k-project">R&amp;D project</span><span>Sept. 2025 – Apr. 2026</span></p>
+    <h3>Mobilis: a wrist rehabilitation device</h3>
+    <p class="stop-org">R&amp;D project · MSc year 1, Aix-Marseille University</p>
+    <p class="stop-desc">Design, numerical simulation, prototyping and volunteer evaluation of a modular wrist rehabilitation orthosis. Selected to be put forward to the PEPITE entrepreneurship programme.</p>
+    <a class="tlink" href="projects/mobilis.html">See details<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+  </div>
+  <div class="stop-node" aria-hidden="true"><i></i></div>
+  <div class="stop-alt">
+    <span class="stop-year" aria-hidden="true">2025</span>
+  </div>
+</article><article class="stop up" data-kind="edu">
+  <div class="stop-text">
+    <p class="mono stop-meta"><span>03 / 10</span><span class="k-edu">Education</span><span>Sept. 2025 – 2027</span></p>
+    <h3>MSc in Tissue and Implant Bioengineering</h3>
+    <p class="stop-org">Aix-Marseille University · Faculty of Sport Sciences</p>
+    <p class="stop-desc">A biomedical engineering degree at the crossroads of mechanics, biology and clinical practice, backed by a movement research laboratory and the hospital.</p>
+    <a class="tlink" href="education/master-bti.html">See details<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+  </div>
+  <div class="stop-node" aria-hidden="true"><i></i></div>
+  <div class="stop-alt">
+    <span class="stop-year" aria-hidden="true">2025</span>
+  </div>
+</article><article class="stop down" data-kind="exp">
+  <div class="stop-text">
+    <p class="mono stop-meta"><span>04 / 10</span><span class="k-exp">Experience</span><span>Jan. – May 2025</span></p>
+    <h3>Research Intern in Neuromechanics</h3>
+    <p class="stop-org">CIRRIS · Interdisciplinary Research Centre in Rehabilitation and Social Integration</p>
+    <p class="stop-desc">EMG data processing in MATLAB: cutaneous reflex, intermuscular coherence and sensorimotor mechanisms, in an international collaboration.</p>
+    <a class="tlink" href="experiences/cirris.html">See details<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+  </div>
+  <div class="stop-node" aria-hidden="true"><i></i></div>
+  <div class="stop-alt">
+    <span class="stop-year" aria-hidden="true">2025</span>
+  </div>
+</article><article class="stop up" data-kind="exp">
+  <div class="stop-text">
+    <p class="mono stop-meta"><span>05 / 10</span><span class="k-exp">Experience</span><span>Sept. 2023 – May 2025</span></p>
+    <h3>Student jobs</h3>
+    <p class="stop-org">Strength coach in Quebec City · Security officer in Chambéry</p>
+    <p class="stop-desc">Security officer in Chambéry (bars, sensitive sites, street festivals), then strength and conditioning coach for the Rouge et Or swimming team at Université Laval, Quebec City.</p>
+    <a class="tlink" href="experiences/jobs-etudiants.html">See details<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+  </div>
+  <div class="stop-node" aria-hidden="true"><i></i></div>
+  <div class="stop-alt">
+    <span class="stop-year" aria-hidden="true">2023</span>
+  </div>
+</article><article class="stop down" data-kind="exp">
+  <div class="stop-text">
+    <p class="mono stop-meta"><span>06 / 10</span><span class="k-exp">Experience</span><span>Apr. – May 2024</span></p>
+    <h3>Research Intern in Biomechanics</h3>
+    <p class="stop-org">LIBM · Inter-university Laboratory of Human Movement Biology</p>
+    <p class="stop-desc">Independent design of a force-velocity protocol and measurement setup; recruited about thirty participants.</p>
+    <a class="tlink" href="experiences/libm.html">See details<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+  </div>
+  <div class="stop-node" aria-hidden="true"><i></i></div>
+  <div class="stop-alt">
+    <span class="stop-year" aria-hidden="true">2024</span>
+  </div>
+</article><article class="stop up" data-kind="edu">
+  <div class="stop-text">
+    <p class="mono stop-meta"><span>07 / 10</span><span class="k-edu">Education</span><span>2023 – 2025</span></p>
+    <h3>BSc in Sport Science – Sport Ergonomics and Motor Performance</h3>
+    <p class="stop-org">Université Savoie Mont Blanc · exchange year at Université Laval</p>
+    <p class="stop-desc">Admitted directly into year 2 through recognition of prior experience, then year 3 as an exchange student at Université Laval (Quebec).</p>
+    <a class="tlink" href="education/licence-staps.html">See details<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+  </div>
+  <div class="stop-node" aria-hidden="true"><i></i></div>
+  <div class="stop-alt">
+    <span class="stop-year" aria-hidden="true">2023</span>
+  </div>
+</article><article class="stop down" data-kind="exp">
+  <div class="stop-text">
+    <p class="mono stop-meta"><span>08 / 10</span><span class="k-exp">Experience</span><span>Dec. 2019 – Jul. 2023</span></p>
+    <h3>Gendarmerie Non-Commissioned Officer</h3>
+    <p class="stop-org">French National Gendarmerie · Mobile Gendarmerie</p>
+    <p class="stop-desc">Public order operations in mainland France and overseas; led up to 30 people, made decisions under heavy pressure.</p>
+    <a class="tlink" href="experiences/gendarmerie.html">See details<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+  </div>
+  <div class="stop-node" aria-hidden="true"><i></i></div>
+  <div class="stop-alt">
+    <span class="stop-year" aria-hidden="true">2019</span>
+  </div>
+</article><article class="stop up" data-kind="exp">
+  <div class="stop-text">
+    <p class="mono stop-meta"><span>09 / 10</span><span class="k-exp">Experience</span><span>Apr. 2018 – Dec. 2019</span></p>
+    <h3>First professional experiences</h3>
+    <p class="stop-org">French Army · Block&#x27;Out · Abscisse Agency</p>
+    <p class="stop-desc">Operational reservist in the French Army, all-round employee at Block&#x27;Out (climbing gym) and receptionist with Abscisse Agency.</p>
+    <a class="tlink" href="experiences/premieres-experiences.html">See details<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+  </div>
+  <div class="stop-node" aria-hidden="true"><i></i></div>
+  <div class="stop-alt">
+    <span class="stop-year" aria-hidden="true">2018</span>
+  </div>
+</article><article class="stop down" data-kind="edu">
+  <div class="stop-text">
+    <p class="mono stop-meta"><span>10 / 10</span><span class="k-edu">Education</span><span>2017 – 2018</span></p>
+    <h3>Preparatory class (PCSI) and double degree in Mathematics / Physics-Chemistry</h3>
+    <p class="stop-org">Lycée Mistral · Avignon University</p>
+    <p class="stop-desc">Strong foundations in maths, physics and chemistry, analytical rigour and an intensive workload.</p>
+    
+  </div>
+  <div class="stop-node" aria-hidden="true"><i></i></div>
+  <div class="stop-alt">
+    <span class="stop-year" aria-hidden="true">2017</span>
+  </div>
+</article>
+    </div>
+    <div class="col ruler" aria-hidden="true">
+      <span class="mono ruler-count"><b>01</b> / 10</span>
+      <div class="ruler-bar"><span class="ruler-fill"></span><div class="ruler-ticks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      <span class="mono ruler-year">2026</span>
+    </div>
+  </div>
+</section>
+<section class="sec" id="projets" data-bg="#0d0e12">
+  <div class="col">
+    <header class="sec-head"><span class="sec-num mono">04</span><h2 class="sec-title"><span class="line"><span>Projects</span></span></h2><span class="sec-note mono">A medical device designed as a team, MSc projects on implants and medical imaging, and two research projects in biomechanics.</span></header>
+    <a class="feature" href="projects/mobilis.html">
+      <figure class="feature-fig"><div class="ph"><img src="../assets/img/mobilis-dispositif.jpg" alt="Annotated 3D model of the Mobilis device" loading="lazy"></div>
+        <span class="crop tl"></span><span class="crop tr"></span><span class="crop bl"></span><span class="crop br"></span>
+        <figcaption class="mono">Fig. 01 · Annotated 3D model of the device</figcaption></figure>
+      <div class="feature-body rv">
+        <p class="mono proj-meta">R&amp;D project · Sept. 2025 – Apr. 2026</p>
+        <h3><span class="line"><span>Mobilis</span></span><span class="line"><span>wrist</span></span><span class="line"><span>rehabilitation</span></span><span class="line"><span>orthosis</span></span></h3>
+        <p>Design, numerical simulation, prototyping and kinematic evaluation on 10 volunteers of a Class I medical device.</p>
+        <ul class="slash"><li>R&amp;D</li><li>SolidWorks</li><li>FEA</li><li>Kinematics</li><li>MDR</li></ul>
+        <span class="btn">See the project<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+      </div>
+    </a>
+    <div class="proj-grid"><a class="proj rv" href="projects/gouttiere-bruxisme.html">
+  <figure><div class="ph"><img src="../assets/img/bruxisme-eprouvettes.jpg" alt="" loading="lazy"></div></figure>
+  <p class="mono proj-meta">Sept. 2026 – Jan. 2027</p>
+  <h3>Occlusal splint for bruxism patients</h3>
+  <p>Tutored research project in a team of three: mechanical tests on 3D-printed dental resins and design of a compression test rig.</p>
+  <ul class="slash"><li>Research</li><li>Mechanical testing</li><li>Strain gauges</li><li>3D printing</li></ul>
+  <span class="tlink">See the project<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+</a><a class="proj rv" href="projects/arthrodese-t12-l1.html">
+  <figure><div class="ph"><img src="../assets/img/arthrodese-plaque.jpg" alt="" loading="lazy"></div></figure>
+  <p class="mono proj-meta">Nov. 2026</p>
+  <h3>Custom T12–L1 fusion plate</h3>
+  <p>Segmentation of a CT scan in Mimics, then design and positioning of a screwed plate in 3-matic.</p>
+  <ul class="slash"><li>Mimics</li><li>3-matic</li><li>Segmentation</li><li>Custom implant</li></ul>
+  <span class="tlink">See the project<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+</a><a class="proj rv" href="projects/col-du-femur.html">
+  <figure><div class="ph"><img src="../assets/img/femur-carte.jpg" alt="" loading="lazy"></div></figure>
+  <p class="mono proj-meta">Nov. 2026</p>
+  <h3>Femoral neck fracture</h3>
+  <p>From CT scan to finite element analysis: from what fall height does the femoral neck break?</p>
+  <ul class="slash"><li>Mimics</li><li>Abaqus</li><li>FEA</li></ul>
+  <span class="tlink">See the project<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+</a><a class="proj rv" href="experiences/libm.html">
+  <figure><div class="ph"><img src="../assets/img/libm-campus.jpg" alt="" loading="lazy"></div><figcaption class="mono">Photo: F. Pépellin, CC BY-SA 4.0</figcaption></figure>
+  <p class="mono proj-meta">Apr. – May 2024</p>
+  <h3>Force-velocity protocol for a vertical pull</h3>
+  <p>Protocol and measurement setup designed independently; test validity and reliability with 30 participants.</p>
+  <ul class="slash"><li>Biomechanics</li><li>Instrumentation</li><li>Statistics</li></ul>
+  <span class="tlink">See the project<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+</a><a class="proj rv" href="experiences/cirris.html">
+  <figure><div class="ph"><img src="../assets/img/laval-campus.jpg" alt="" loading="lazy"></div></figure>
+  <p class="mono proj-meta">Jan. – May 2025</p>
+  <h3>Neuromechanical EMG signal analysis</h3>
+  <p>EMG signal processing in MATLAB (cutaneous reflex, intermuscular coherence) in a French-Quebec project.</p>
+  <ul class="slash"><li>MATLAB</li><li>Signal processing</li><li>Research</li></ul>
+  <span class="tlink">See the project<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+</a></div>
+  </div>
+</section>
+<section class="sec" id="recommandations" data-bg="#12100d">
+  <div class="col">
+    <header class="sec-head"><span class="sec-num mono">05</span><h2 class="sec-title"><span class="line"><span>References</span></span></h2><span class="sec-note mono">What my supervisors say</span></header>
+    <div class="recos"><figure class="reco rv">
+  <figcaption>
+    <span class="mono idx">01</span>
+    <strong>Morgane Lignereux</strong>
+    <span>Quality Manager · HTI Technologies</span>
+    <span class="mono dim">July 2026</span>
+    <a class="tlink" href="../assets/docs/lettre-recommandation-hti.pdf" target="_blank" rel="noopener">Read the letter (PDF, French)<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+  </figcaption>
+  <blockquote>Yoan fitted into the team with ease and naturalness. His good humour, his way with people and his eagerness to learn quickly earned him his place and the trust of his colleagues. […] His seriousness, motivation and commitment were unanimously appreciated by the HTI team. Yoan showed genuine professional conduct, combining autonomy and team spirit.</blockquote>
+</figure><figure class="reco rv">
+  <figcaption>
+    <span class="mono idx">02</span>
+    <strong>Martin Simoneau, Ph. D.</strong>
+    <span>Full Professor · Department of Kinesiology, Université Laval</span>
+    <span class="mono dim">March 2025</span>
+    <a class="tlink" href="../assets/docs/lettre-recommandation-universite-laval.pdf" target="_blank" rel="noopener">Read the letter (PDF, French)<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+  </figcaption>
+  <blockquote>Yoan is a brilliant student: he achieved one of the best results, 20 points above the average. He carries out every task assigned to him with professionalism and rigour. He is organised, autonomous and meticulous.</blockquote>
+</figure><figure class="reco rv">
+  <figcaption>
+    <span class="mono idx">03</span>
+    <strong>Pierre Samozino</strong>
+    <span>Associate Professor (HDR) · Head of the Sports Science Department, Université Savoie Mont Blanc</span>
+    <span class="mono dim">March 2025</span>
+    <a class="tlink" href="../assets/docs/lettre-recommandation-usmb-libm.pdf" target="_blank" rel="noopener">Read the letter (PDF, French)<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+  </figcaption>
+  <blockquote>He is a very serious and dynamic student. […] He showed great autonomy, rigour and maturity in this work. It is quite rare for this kind of assignment to be given to a second-year undergraduate.</blockquote>
+</figure></div>
+  </div>
+</section>
+<section class="sec" id="au-dela" data-bg="#0b0f0e">
+  <div class="col">
+    <header class="sec-head"><span class="sec-num mono">06</span><h2 class="sec-title"><span class="line"><span>Beyond the CV</span></span></h2><span class="sec-note mono">Commitments, sport and travel: they shaped me as much as my degrees.</span></header>
+    <div class="by-grid"><article class="by rv">
+  <div class="ph"><img src="../assets/img/parachutisme.jpg" alt="" loading="lazy"></div>
+  <div class="by-body"><span class="mono idx">01</span><h3>Sport &amp; challenge</h3><p>Skydiving licence B, scuba diving level 1. Climbing, swimming, running and weightlifting, practised weekly.</p></div>
+</article><article class="by rv">
+  <div class="ph"><img src="../assets/img/voyage-japon.jpg" alt="" loading="lazy"></div>
+  <div class="by-body"><span class="mono idx">02</span><h3>Travel &amp; languages</h3><p>Canada, the USA, Japan, Spain, Italy, England, the Netherlands, Germany, Hungary. Self-taught Japanese for 3 years.</p></div>
+</article><article class="by rv">
+  <div class="ph"><img src="../assets/img/voyage-randonnee.jpg" alt="" loading="lazy"></div>
+  <div class="by-body"><span class="mono idx">03</span><h3>Commitments</h3><p>Volunteer and assistant at ADDAB (sports association), French Army reservist, two years of intensive training for the GIGN selection.</p></div>
+</article><article class="by rv">
+  <div class="ph"><img src="../assets/img/curiosite.jpg" alt="" loading="lazy"></div>
+  <div class="by-body"><span class="mono idx">04</span><h3>Curiosity</h3><p>Science, economics, photography, human relations, biomedical technologies and artificial intelligence.</p></div>
+</article></div>
+  </div>
+</section>
+<section class="sec contact" id="contact" data-bg="#0b0b0c">
+  <div class="col">
+    <header class="sec-head"><span class="sec-num mono">07</span><h2 class="sec-title"><span class="line"><span>Contact</span></span></h2><span class="sec-note mono">An opportunity, a question, a project? I reply quickly.</span></header>
+    <p class="giant" aria-hidden="true"><span class="line"><span>Let&#x27;s talk.</span></span></p>
+    <div class="c-rows">
+      <a class="c-row rv" href="sms:+33618678240?&amp;body=Hello%20Yoan%2C%20I%27m%20contacting%20you%20after%20visiting%20your%20portfolio."><span class="mono">Phone · Text</span><strong>06 18 67 82 40</strong><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+      <a class="c-row rv" href="mailto:rousselot.yoan98@gmail.com?subject=Contact%20from%20your%20portfolio"><span class="mono">Email</span><strong>rousselot.yoan98@gmail.com</strong><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+      <a class="c-row rv" href="https://www.linkedin.com/in/yoan-rousselot-244839262/" target="_blank" rel="noopener"><span class="mono">LinkedIn</span><strong>yoan-rousselot</strong><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+      <div class="c-row rv static"><span class="mono">City</span><strong>Marseille, France</strong><em>Open to relocation in France and abroad</em></div>
+    </div>
+    <p class="call-line rv"><a class="tlink" href="tel:+33618678240">Or call me directly<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></p>
+  </div>
+  <footer class="foot col mono"><span>© 2026 Yoan Rousselot</span><a href="#top">Back to top ↑</a></footer>
+</section>
+</main>
+<div class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Enlarged image">
+  <button class="lb-close mono" aria-label="Close">Close ×</button>
+  <figure><img alt=""><figcaption class="mono"></figcaption></figure>
+</div>
+<script src="../assets/main.js" defer></script>
+</body>
+</html>

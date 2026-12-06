@@ -6,6 +6,7 @@
 <title>Yoan Rousselot · Portfolio</title>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0b0b0c">
+<link rel="alternate" hreflang="en" href="en/index.html">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,6 +27,7 @@
     else if (/^sms:/.test(h)) n = "clic-sms";
     else if (/linkedin\.com/.test(h)) n = "clic-linkedin";
     else if (/\.pdf(\?|$)/.test(h)) n = "lettre-" + h.split("?")[0].split("/").pop().split(".pdf")[0].replace("lettre-", "").replace("recommandation-", "");
+    else if (a.hasAttribute("hreflang")) n = "langue-" + a.getAttribute("hreflang");
     if (n) window.goatcounter.count({path: "/" + site + "/" + n, title: n, event: true});
   });
 })();
@@ -38,6 +40,9 @@
 <header class="top">
   <a class="mark" href="#top" aria-label="Accueil"><b>YR</b><span>Yoan Rousselot</span></a>
   <nav class="top-nav" aria-label="Navigation"><a href="#profil"><i class="mono">01</i>Profil</a><a href="#competences"><i class="mono">02</i>Compétences</a><a href="#parcours"><i class="mono">03</i>Parcours</a><a href="#projets"><i class="mono">04</i>Projets</a><a href="#recommandations"><i class="mono">05</i>Recommandations</a><a href="#contact"><i class="mono">06</i>Contact</a></nav>
+  <div class="lang-sw mono" role="group" aria-label="Langue">
+    <span class="current" aria-current="true">FR</span><a href="en/index.html" hreflang="en" lang="en" title="Read in English">EN</a>
+  </div>
   <button class="burger" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
 </header>
 <main>
@@ -110,7 +115,6 @@
   <div class="stop-node" aria-hidden="true"><i></i></div>
   <div class="stop-alt">
     <span class="stop-year" aria-hidden="true">2026</span>
-    
   </div>
 </article><article class="stop down" data-kind="project">
   <div class="stop-text">
@@ -123,7 +127,6 @@
   <div class="stop-node" aria-hidden="true"><i></i></div>
   <div class="stop-alt">
     <span class="stop-year" aria-hidden="true">2025</span>
-    
   </div>
 </article><article class="stop up" data-kind="edu">
   <div class="stop-text">
@@ -136,7 +139,6 @@
   <div class="stop-node" aria-hidden="true"><i></i></div>
   <div class="stop-alt">
     <span class="stop-year" aria-hidden="true">2025</span>
-    
   </div>
 </article><article class="stop down" data-kind="exp">
   <div class="stop-text">
@@ -149,7 +151,6 @@
   <div class="stop-node" aria-hidden="true"><i></i></div>
   <div class="stop-alt">
     <span class="stop-year" aria-hidden="true">2025</span>
-    
   </div>
 </article><article class="stop up" data-kind="exp">
   <div class="stop-text">
@@ -162,7 +163,6 @@
   <div class="stop-node" aria-hidden="true"><i></i></div>
   <div class="stop-alt">
     <span class="stop-year" aria-hidden="true">2023</span>
-    
   </div>
 </article><article class="stop down" data-kind="exp">
   <div class="stop-text">
@@ -175,7 +175,6 @@
   <div class="stop-node" aria-hidden="true"><i></i></div>
   <div class="stop-alt">
     <span class="stop-year" aria-hidden="true">2024</span>
-    
   </div>
 </article><article class="stop up" data-kind="edu">
   <div class="stop-text">
@@ -188,7 +187,6 @@
   <div class="stop-node" aria-hidden="true"><i></i></div>
   <div class="stop-alt">
     <span class="stop-year" aria-hidden="true">2023</span>
-    
   </div>
 </article><article class="stop down" data-kind="exp">
   <div class="stop-text">
@@ -201,7 +199,6 @@
   <div class="stop-node" aria-hidden="true"><i></i></div>
   <div class="stop-alt">
     <span class="stop-year" aria-hidden="true">2019</span>
-    
   </div>
 </article><article class="stop up" data-kind="exp">
   <div class="stop-text">
@@ -214,7 +211,6 @@
   <div class="stop-node" aria-hidden="true"><i></i></div>
   <div class="stop-alt">
     <span class="stop-year" aria-hidden="true">2018</span>
-    
   </div>
 </article><article class="stop down" data-kind="edu">
   <div class="stop-text">
@@ -227,7 +223,6 @@
   <div class="stop-node" aria-hidden="true"><i></i></div>
   <div class="stop-alt">
     <span class="stop-year" aria-hidden="true">2017</span>
-    
   </div>
 </article>
     </div>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quality Engineering Intern · Yoan Rousselot</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="alternate" hreflang="fr" href="../../experiences/hti-technologies.html">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<script>
+/* Mesure d'audience sans cookie (GoatCounter) : pages vues et clics sur les contacts / lettres. */
+(function () {
+  var sites = {"yoan-rousselot-portfolio": "principal", "rousselot-yoan-portfolio": "rousselot-yoan", "yoan-rousselot-portfolio-v1": "v1"};
+  var site = sites[location.hostname.split(".")[0]] || location.hostname;
+  window.goatcounter = {path: function (p) { return "/" + site + p; }};
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest ? ev.target.closest("a[href]") : null;
+    if (!a || !window.goatcounter.count) return;
+    var h = a.getAttribute("href"), n = "";
+    if (/^mailto:/.test(h)) n = "clic-email";
+    else if (/^tel:/.test(h)) n = "clic-appel";
+    else if (/^sms:/.test(h)) n = "clic-sms";
+    else if (/linkedin\.com/.test(h)) n = "clic-linkedin";
+    else if (/\.pdf(\?|$)/.test(h)) n = "lettre-" + h.split("?")[0].split("/").pop().split(".pdf")[0].replace("lettre-", "").replace("recommandation-", "");
+    else if (a.hasAttribute("hreflang")) n = "langue-" + a.getAttribute("hreflang");
+    if (n) window.goatcounter.count({path: "/" + site + "/" + n, title: n, event: true});
+  });
+})();
+</script>
+<script data-goatcounter="https://rousselot-yoan.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span></span></div>
+<header class="top">
+  <a class="mark" href="../index.html#top" aria-label="Home"><b>YR</b><span>Yoan Rousselot</span></a>
+  <nav class="top-nav" aria-label="Navigation"><a href="../index.html#profil"><i class="mono">01</i>Profile</a><a href="../index.html#competences"><i class="mono">02</i>Skills</a><a href="../index.html#parcours"><i class="mono">03</i>Journey</a><a href="../index.html#projets"><i class="mono">04</i>Projects</a><a href="../index.html#recommandations"><i class="mono">05</i>References</a><a href="../index.html#contact"><i class="mono">06</i>Contact</a></nav>
+  <div class="lang-sw mono" role="group" aria-label="Language">
+    <span class="current" aria-current="true">EN</span><a href="../../experiences/hti-technologies.html" hreflang="fr" lang="fr" title="Lire en français">FR</a>
+  </div>
+  <button class="burger" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
+</header>
+<main>
+
+<section class="d-hero" data-bg="#0b0b0c">
+  <div class="col">
+    <a class="tlink back" href="../index.html#parcours"><svg class="arr back-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Back to my journey</a>
+    <p class="mono d-meta rv"><span class="idx">Experience</span><span>Apr. – Aug. 2026</span><span>Décines-Charpieu (Lyon), France</span></p>
+    <h1 class="d-title"><span class="line"><span>Quality Engineering Intern</span></span></h1>
+    <p class="d-org rv">HTI Technologies · HTI Group</p>
+    <div class="d-top">
+      <p class="d-summary rv">Building the quality management system of AURA Lab, the group&#x27;s future calibration and testing laboratory, towards COFRAC accreditation under ISO/IEC 17025, and digitalising quality processes.</p>
+      
+    </div>
+    <dl class="facts rv"><div class="fact"><dt class="mono">Period</dt><dd>Apr. – Aug. 2026</dd></div><div class="fact"><dt class="mono">Location</dt><dd>Décines-Charpieu (Lyon), France</dd></div><div class="fact"><dt class="mono">Role</dt><dd>MSc year-1 internship, quality department</dd></div></dl>
+    
+  </div>
+</section>
+<section class="sec d-body" data-bg="#100f0d">
+  <div class="col"><section class="d-block"><header class="d-block-head rv"><span class="mono idx">01</span><h2>Context</h2></header><div class="d-content rv"><p>HTI Group (HTI Technologies, HTI Med and AURA Lab) designs and manufactures plasma-sprayed coatings, bioceramics and components for implantable medical devices. In this sector, <strong>document control and traceability</strong> are essential to comply with ISO 13485, ISO/IEC 17025 and the MDR 2017/745.</p><p>My internship was part of the creation of <strong>AURA Lab</strong>, a future calibration and testing laboratory whose quality system had to be built from scratch on the Qualnet platform, towards COFRAC accreditation.</p></div></section><section class="d-block"><header class="d-block-head rv"><span class="mono idx">02</span><h2>Missions</h2></header><div class="d-content rv"><ul><li><strong>ISO/IEC 17025 document system</strong>: folder structure, user groups, access-rights matrix, document coding, approval cycle; writing, revising and importing quality documents.</li><li><strong>Process digitalisation</strong>: designing and deploying Qualnet workflows (moderator tickets, workstation audits, anomalies) with the departments involved, to standardise processes, cut redundant manual entry and improve traceability.</li><li><strong>Redesign of the Qualnet portal</strong> and of the document management system's usability, together with process owners.</li><li><strong>Workstation audits in production</strong>: reports, corrective and preventive action plans (CAPA), follow-up with process owners.</li><li><strong>Promoting a quality culture</strong>: presenting findings in cross-department meetings and following up actions to control non-conformity risk.</li></ul></div></section><section class="d-block"><header class="d-block-head rv"><span class="mono idx">03</span><h2>Method and results</h2></header><div class="d-content rv"><p>I organised the work around the <strong>PDCA cycle</strong>, the reference method in quality engineering cited by ISO 13485, with tracking indicators: document compliance rate (TCD), audit completion rate (TRA), CAPA closure rate and average processing time.</p><p>After several beta-testing phases, the <strong>moderator-ticket</strong> and <strong>workstation-audit</strong> workflows were fully operational by the end of the internship.</p></div></section><section class="d-block"><header class="d-block-head rv"><span class="mono idx">04</span><h2>Key takeaways</h2></header><div class="d-content rv"><p>Hands-on experience of a demanding, regulated biomedical manufacturing environment: balancing standards, the teams' operational needs and competitiveness, and getting everyone on board with new tools.</p></div></section><section class="d-block"><header class="d-block-head rv"><span class="mono idx">05</span><h2>Skills used</h2></header><div class="d-content rv"><ul class="dots three"><li>ISO/IEC 17025</li><li>ISO 13485</li><li>MDR 2017/745</li><li>Document control</li><li>Auditing</li><li>CAPA</li><li>Traceability</li><li>Qualnet workflows</li><li>PDCA</li><li>Quality KPIs</li><li>Cross-department meetings</li></ul></div></section><section class="d-block"><header class="d-block-head rv"><span class="mono idx">06</span><h2>Reference</h2></header>
+  <figure class="d-content d-reco rv">
+    <blockquote>Yoan fitted into the team with ease and naturalness. His good humour, his way with people and his eagerness to learn quickly earned him his place and the trust of his colleagues. […] His seriousness, motivation and commitment were unanimously appreciated by the HTI team. Yoan showed genuine professional conduct, combining autonomy and team spirit.</blockquote>
+    <figcaption><strong>Morgane Lignereux</strong><span>Quality Manager · HTI Technologies</span>
+      <a class="tlink" href="../../assets/docs/lettre-recommandation-hti.pdf" target="_blank" rel="noopener">Read the letter (PDF, French)<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></figcaption>
+  </figure></section></div>
+</section>
+<section class="d-end" data-bg="#0b0b0c">
+  <nav class="col pn-row" aria-label="Other pages">
+    <span></span>
+    <a class="pn pn-next" href="../projects/mobilis.html"><span class="mono">Next</span><strong>Mobilis project</strong><span class="mono dim">Sept. 2025 – Apr. 2026</span></a>
+  </nav>
+  <footer class="foot col mono"><span>© 2026 Yoan Rousselot</span><a href="../index.html#contact">Get in touch ↗</a></footer>
+</section>
+</main>
+<div class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Enlarged image">
+  <button class="lb-close mono" aria-label="Close">Close ×</button>
+  <figure><img alt=""><figcaption class="mono"></figcaption></figure>
+</div>
+<script src="../../assets/main.js" defer></script>
+</body>
+</html>
