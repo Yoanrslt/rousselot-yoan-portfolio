@@ -558,6 +558,53 @@ PAGES = [
         },
     },
     {
+        "slug": "impact-javelot", "section": "projects", "kind": "project", "year": "2026",
+        "cover": "javelot-energie.jpg",
+        "gallery": [],
+        "fr": {
+            "title": "Impact d'un javelot : la pointe ou le matériau ?",
+            "short": "Impact d'un javelot",
+            "tag": "Projet de Master 2",
+            "org": "Modélisation numérique · Master 2 BTI, Aix-Marseille Université",
+            "place": "Marseille",
+            "period": "Déc. 2026",
+            "role": "Projet en binôme",
+            "summary": "Quatorze calculs Abaqus/Explicit pour savoir ce qui décide si un javelot reste planté dans une plaque de liège ou la traverse : la forme de sa pointe ou son matériau.",
+            "timeline": "Simulation en dynamique explicite de l'impact d'un javelot sur une cible en liège, avec 4 formes de pointe et 3 matériaux.",
+            "highlights": [("14 calculs", "4 pointes, 3 matériaux et 2 maillages de contrôle"), ("≈ 23 J", "seulement absorbés avec la pointe courte, quel que soit le matériau"), ("< 10 MPa", "dans le javelot, qui reste élastique dans tous les cas")],
+            "sections": [
+                ("La question", "<p>À 10 m/s, contre une plaque de liège de 50 mm, qu'est-ce qui décide si le javelot reste planté ou traverse : la géométrie de sa pointe ou son matériau ? Pour comparer les cas, nous avons suivi l'énergie absorbée par la cible, la vitesse du javelot en fin de calcul et la profondeur atteinte par la pointe.</p><p>Le modèle fourni au départ ne tournait pas : projectile en cylindre plein, maillage très grossier, durée simulée de 0,5 s pour un impact de quelques millisecondes, calculs arrêtés en erreur. Nous l'avons reconstruit entièrement.</p>"),
+                ("Le modèle", "<ul><li><strong>Abaqus/Explicit en axisymétrique</strong> : impact normal et centré, moins de 1 000 nœuds imposés par la licence étudiante.</li><li><strong>Javelot</strong> de 2,6 m et 28 mm de diamètre, tête pleine de 250 mm, fût en tube de 0,85 mm d'épaisseur : 0,80 kg en aluminium, proche des 800 g réglementaires.</li><li><strong>4 pointes</strong> : cônes de 150, 100, 50 et 15 mm de long.</li><li><strong>3 matériaux</strong> à géométrie identique : aluminium 7075, acier et composite carbone. La masse varie donc de 0,41 à 2,5 kg.</li><li><strong>Liège</strong> en mousse écrasable (crushable foam), avec un plateau d'écrasement à 0,9 MPa qui monte à 12 MPa à la densification. La rupture passe par l'érosion des éléments, avec un critère qui dépend de la triaxialité.</li><li><strong>Contact</strong> cinématique sur tous les nœuds du liège, frottement de 0,3.</li></ul>"),
+                ("Valider avant d'exploiter", "<p>Le modèle retenu est le quatrième essai. Les trois premiers ont été écartés : à 25 m/s le javelot traversait sans rien perdre et l'énergie d'hourglass atteignait 30 % ; avec un contact par pénalité, la pointe passait à travers le maillage du liège sans le repousser, même avec une raideur multipliée par 50.</p><ul><li><strong>Convergence</strong> : trois maillages (379, 586 et 870 nœuds) donnent la même pénétration à 3 % près et la même énergie absorbée à 1 % près.</li><li><strong>Bilan d'énergie</strong> : dérive de l'énergie totale inférieure à 3,3 % sur tous les calculs.</li><li><strong>Hourglass</strong> sous 10 % de l'énergie interne, sauf pour la pointe la plus courte (14 à 15 %), dont les résultats sont lus avec plus de prudence.</li></ul>"),
+                ("Résultats", "<p>Sur les 12 cas, 5 javelots restent plantés et 7 traversent la plaque : tous ceux en acier, l'aluminium avec les deux pointes courtes et le carbone avec la plus courte.</p>[[stats:99 à 100 %~de l'énergie absorbée avec une pointe effilée, en aluminium et en carbone;≈ 23 J~absorbés avec la pointe de 15 mm, pour les trois matériaux;6,8 m/s~vitesse de sortie du javelot en aluminium avec cette pointe]][[fig:javelot-courbes.jpg|Énergie absorbée, vitesse en fin de calcul et pénétration en fonction de la longueur du cône, par matériau]][[fig:javelot-energie.jpg|Répartition de l'énergie absorbée par la cible : écrasement du liège, frottement et autres termes, comparée à l'énergie cinétique initiale]]"),
+                ("Ce que montrent les cartes de champs", "<p>Une pointe longue écarte le liège sans l'arracher. Le liège comprimé se referme sur la tête et le fût, et le frottement freine le javelot sur toute la longueur engagée. Avec les pointes longues, ce frottement dissipe 13 à 76 J selon le matériau, contre 3 à 4 J avec la pointe courte.</p>[[fig:javelot-pointe-longue.jpg|Pointe de 150 mm en aluminium : le liège reste autour de la tête et le javelot s'arrête]]<p>Une pointe courte agit comme un poinçon. Elle découpe un bouchon de liège, visible sous la plaque, et laisse un trou presque au diamètre du javelot qui ne serre plus la tige.</p>[[fig:javelot-pointe-courte.jpg|Pointe de 15 mm en aluminium : un bouchon de liège est éjecté et le javelot traverse]]<p>Le matériau du javelot n'agit que par sa masse. Les contraintes dans le javelot restent entre 4,6 et 9,3 MPa, moins de 2 % de la limite élastique de l'aluminium. L'acier, deux à trois fois plus lourd, apporte 105 à 125 J et traverse dans tous les cas. L'effort de freinage, entre 460 et 790 N, recoupe un calcul à la main : 0,9 à 1,3 MPa d'écrasement sur les 616 mm² de la section du javelot.</p>"),
+                ("Limites et suites", "<p>Les paramètres du liège viennent de la littérature et n'ont pas été calibrés par un essai. Les valeurs absolues sont donc indicatives, mais les tendances entre cas restent comparables puisque tous partagent la même cible. Le critère d'érosion et le coefficient de frottement pèsent directement sur les mécanismes observés, et le modèle axisymétrique ne permet pas d'étudier un impact oblique.</p><p>Les suites possibles : comparer les matériaux à masse égale, faire varier la vitesse pour tracer la limite de perforation de chaque pointe, et calibrer le liège sur un essai de compression.</p>"),
+            ],
+            "skills": ["Abaqus/Explicit", "Dynamique rapide", "Modèle axisymétrique", "Mousse écrasable", "Érosion d'éléments", "Contact et frottement", "Étude de convergence", "Bilan énergétique", "Analyse critique"],
+        },
+        "en": {
+            "title": "Javelin impact: tip shape or material?",
+            "short": "Javelin impact",
+            "tag": "MSc year 2 project",
+            "org": "Numerical modelling · MSc year 2, Aix-Marseille University",
+            "place": "Marseille, France",
+            "period": "Dec. 2026",
+            "role": "Team of two",
+            "summary": "Fourteen Abaqus/Explicit runs to find out what decides whether a javelin sticks in a cork plate or goes through it: the shape of its tip or its material.",
+            "timeline": "Explicit dynamics simulation of a javelin hitting a cork target, with 4 tip shapes and 3 materials.",
+            "highlights": [("14 runs", "4 tips, 3 materials and 2 check meshes"), ("≈ 23 J", "only absorbed with the short tip, whatever the material"), ("< 10 MPa", "in the javelin, which stays elastic in every case")],
+            "sections": [
+                ("The question", "<p>At 10 m/s, against a 50 mm cork plate, what decides whether the javelin sticks or goes through: the geometry of its tip or its material? To compare the cases, we tracked the energy absorbed by the target, the javelin's speed at the end of the run and the depth reached by the tip.</p><p>The model provided at the start did not run: a solid cylinder as projectile, a very coarse mesh, 0.5 s of simulated time for an impact lasting a few milliseconds, and jobs ending in errors. We rebuilt it from scratch.</p>"),
+                ("The model", "<ul><li><strong>Axisymmetric Abaqus/Explicit</strong>: normal, centred impact, under the 1,000-node limit of the student licence.</li><li><strong>Javelin</strong> 2.6 m long and 28 mm in diameter, 250 mm solid head, shaft made of a 0.85 mm thick tube: 0.80 kg in aluminium, close to the regulation 800 g.</li><li><strong>4 tips</strong>: cones 150, 100, 50 and 15 mm long.</li><li><strong>3 materials</strong> with the same geometry: 7075 aluminium, steel and carbon composite. Mass therefore ranges from 0.41 to 2.5 kg.</li><li><strong>Cork</strong> modelled as crushable foam, with a crushing plateau at 0.9 MPa rising to 12 MPa at densification. Failure is handled by element erosion, with a criterion that depends on stress triaxiality.</li><li><strong>Kinematic contact</strong> on every cork node, friction coefficient of 0.3.</li></ul>"),
+                ("Validating before using it", "<p>The final model is the fourth attempt. The first three were discarded: at 25 m/s the javelin went through losing almost nothing and hourglass energy reached 30%; with penalty contact, the tip passed through the cork mesh without pushing it aside, even with a stiffness multiplied by 50.</p><ul><li><strong>Convergence</strong>: three meshes (379, 586 and 870 nodes) give the same penetration within 3% and the same absorbed energy within 1%.</li><li><strong>Energy balance</strong>: total energy drift below 3.3% in every run.</li><li><strong>Hourglass</strong> energy below 10% of internal energy, except for the shortest tip (14 to 15%), whose results are read with more caution.</li></ul>"),
+                ("Results", "<p>Out of 12 cases, 5 javelins stick in the plate and 7 go through: all the steel ones, aluminium with the two short tips and carbon with the shortest one.</p>[[stats:99 to 100%~of the energy absorbed with a slender tip, in aluminium and carbon;≈ 23 J~absorbed with the 15 mm tip, for all three materials;6.8 m/s~exit speed of the aluminium javelin with that tip]][[fig:javelot-courbes.jpg|Absorbed energy, speed at the end of the run and penetration against cone length, by material]][[fig:javelot-energie.jpg|Breakdown of the energy absorbed by the target: cork crushing, friction and other terms, against the initial kinetic energy]]"),
+                ("What the field maps show", "<p>A long tip pushes the cork aside without tearing it out. The compressed cork closes back onto the head and shaft, and friction brakes the javelin along the whole engaged length. With long tips, this friction dissipates 13 to 76 J depending on the material, against 3 to 4 J with the short tip.</p>[[fig:javelot-pointe-longue.jpg|150 mm tip in aluminium: the cork stays around the head and the javelin stops]]<p>A short tip acts like a punch. It cuts out a cork plug, visible under the plate, and leaves a hole almost as wide as the javelin, which no longer grips the shaft.</p>[[fig:javelot-pointe-courte.jpg|15 mm tip in aluminium: a cork plug is ejected and the javelin goes through]]<p>The javelin's material only matters through its mass. Stresses in the javelin stay between 4.6 and 9.3 MPa, less than 2% of the yield strength of aluminium. Steel, two to three times heavier, brings 105 to 125 J and goes through in every case. The braking force, between 460 and 790 N, matches a hand calculation: 0.9 to 1.3 MPa of crushing stress over the 616 mm² cross-section of the javelin.</p>"),
+                ("Limitations and next steps", "<p>The cork parameters come from the literature and were not calibrated against a test. Absolute values are therefore indicative, but the trends between cases remain comparable since they all share the same target. The erosion criterion and the friction coefficient directly drive the mechanisms observed, and the axisymmetric model cannot handle an oblique impact.</p><p>Possible next steps: comparing materials at equal mass, varying the speed to map the perforation limit of each tip, and calibrating the cork on a compression test.</p>"),
+            ],
+            "skills": ["Abaqus/Explicit", "Impact dynamics", "Axisymmetric model", "Crushable foam", "Element erosion", "Contact and friction", "Convergence study", "Energy balance", "Critical analysis"],
+        },
+    },
+    {
         "slug": "cirris", "section": "experiences", "kind": "exp", "year": "2025", "letter": "laval",
         "cover": "laval-campus.jpg",
         "gallery": [],
@@ -804,7 +851,7 @@ TIMELINE_ORDER = ["hti-technologies", "mobilis", "master-bti", "cirris", "jobs-e
 # Ordre des pages de détail (navigation précédent / suivant). Les projets de Master 2
 # ont leur page mais n'apparaissent pas dans la frise du parcours.
 DETAIL_ORDER = ["hti-technologies", "mobilis", "gouttiere-bruxisme", "arthrodese-t12-l1", "col-du-femur",
-                "master-bti", "cirris", "jobs-etudiants", "libm",
+                "impact-javelot", "master-bti", "cirris", "jobs-etudiants", "libm",
                 "licence-staps", "gendarmerie", "premieres-experiences"]
 
 # Projets mis en avant (slug de page, tags)
@@ -821,6 +868,9 @@ PROJECTS = [
     {"slug": "col-du-femur", "image": "femur-carte.jpg",
      "fr": {"title": "Fracture du col du fémur", "text": "Du scanner au calcul par éléments finis : à partir de quelle hauteur de chute le col du fémur casse-t-il ?", "tags": ["Mimics", "Abaqus", "Éléments finis"]},
      "en": {"title": "Femoral neck fracture", "text": "From CT scan to finite element analysis: from what fall height does the femoral neck break?", "tags": ["Mimics", "Abaqus", "FEA"]}},
+    {"slug": "impact-javelot", "image": "javelot-energie.jpg",
+     "fr": {"title": "Impact d'un javelot sur du liège", "text": "Quatorze calculs en dynamique explicite : est-ce la forme de la pointe ou le matériau qui décide si le javelot reste planté ou traverse ?", "tags": ["Abaqus/Explicit", "Éléments finis", "Impact"]},
+     "en": {"title": "Javelin impact on cork", "text": "Fourteen explicit dynamics runs: is it the tip shape or the material that decides whether the javelin sticks or goes through?", "tags": ["Abaqus/Explicit", "FEA", "Impact"]}},
     {"slug": "libm", "image": "libm-campus.jpg",
      "fr": {"title": "Protocole force-vitesse au tirage vertical", "text": "Protocole et dispositif de mesure conçus en autonomie, validité et reproductibilité d'un test, 30 participants.", "tags": ["Biomécanique", "Instrumentation", "Statistiques"]},
      "en": {"title": "Force-velocity protocol for a vertical pull", "text": "Protocol and measurement setup designed independently; test validity and reliability with 30 participants.", "tags": ["Biomechanics", "Instrumentation", "Statistics"]}},
